@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Javascript - Máscara</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="arquivo.js" defer></script>
+</head>
+<body>
+    <div class="container">
+    <form id="cadastro">
+        <h2>Formulário</h2>
+        <label for="nome">Nome:</label>
+        <input type="text"  id="nome" name="nome" required>
+        <label for="endereco">Endereço:</label>
+        <input type="endereco" id="endereco" name="endereco" required>
+        <label for="CEP">CEP:</label>
+        <input type="text" placeholder="xx.xxx-xxx" oninput=mascara_cep() maxlength="8"  required id="CEP" name="CEP" required>
+        <label for="CPF">CPF:</label>
+        <input type="text"  placeholder="xxx.xxx.xxx-xx" oninput=mascara_cpf() maxlength="11"  id="CPF" name="CPF" require did="CPF" required>
+        <label for="telefone">TELEFONE:</label>
+        <input type="telefone" placeholder="(31)99999-9999" id="telefone"  oninput=mascara_telefone() maxlength="14" name="telefone" required>
+        <label for="CNPJ">CNPJ:</label>
+        <input type="text" id="CNPJ" placeholder="XX.XXX.XXX/0001-XX" id="CNPJ"  oninput=mascara_cnpj() maxlength="14"  name="CNPJ" required>
+        <label for="codigo">CODIGO:</label>
+        <input type="text" placeholder="xx_xx//xxx-xxx.9.xxx" id="codigo"  oninput=mascara_codigo() maxlength="14"  name="codigo" required>
+        <input type="submit" value="Enviar">
+       </form>
+    </div>
+</body>
+</html>

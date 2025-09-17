@@ -1,0 +1,36 @@
+*{margin:0;
+    padding:0; 
+    box-sizing: border-box;}
+
+body{height:100vh;
+     padding: 50px 100px;
+     background-color: gray;
+     }
+#cadastro h2{color:black; margin-top: -4%;margin-left: 34%; font-size:30px;}
+
+.container{height:62%;
+           width: 44%;
+           margin-top: 7%;
+            margin-left: 34%;
+        justify-content: center;
+        align-items: center;}
+
+#cadastro{display:grid;
+        grid-template-columns: 1fr;
+        grid-template-rows: 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
+        height: 500px;
+        width: 500px;}
+
+input{
+    display:inline-block;
+    width: 100%;
+    padding: 10px;
+    margin-top: 1%;
+    border-radius: 5px;
+    color:black;
+    cursor: pointer;}
+
+label{font-size: 16px;
+        font-family: Arial, sans-serif;}
+
+#cadastro input[type="submit"]:hover {background-color:gray; box-shadow: 5px 10px; cursor:pointer;}
